@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat&display=swap');
+
+:root{
+    --cor-primaria: #2C3639;
+    --cor-secundaria: #dcd7c9;
+    --cor-terciaria: #a27b5c;
+    --cr-hver:  #3F4E4F;
+}
+*{ 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+.titulo-destaque {
+    color: var(--cor-secundaria)
+}
+.apresentaçao{
+    padding: 5% 15%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:82px;
+}
+.tamanho{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.maior{
+    font-size: 2.25rem;
+    font-family: "Krona One", sans-serif;
+
+ 
+}
+
+.menor{
+    font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    justify-content: space-between;
+}
+.subtitulo{
+    font-family: "Krona One", sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+.botao{
+    border: 2px solid var(--cor-terciaria);
+    width: 50%;
+    text-align:center;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 21.5px 0 ;
+    text-decoration: none;
+    color: var(--cor-secundaria);
+    font-family: "Montserrat", sans-serif;
+    gap: 16px;
+}
+.botao:hover{
+    background-color: var(--cr-hver)
+}
+.rodape{
+    padding: 24px;
+  color: var(--cor-primaria);
+  background-color: var(--cor-terciaria);
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+
+}
+.cabecalho_link{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-terciaria);
+    text-decoration: none;
+}
+.cabecalho{
+    padding: 2% 0% 0% 15%;
+}
+.cabecalho_menu{
+    display:flex;
+    gap:80px;
+
+}
+.imagem{
+   width: 50%; 
+}
+@media (max-width: 1200px){
+    .apresentaçao{
+        flex-direction:column-reverse;
+    }
+}
